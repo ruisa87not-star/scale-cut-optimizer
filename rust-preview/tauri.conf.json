@@ -1,0 +1,12 @@
+{
+  "$schema":"https://schema.tauri.app/config/2",
+  "productName":"Scale Cut Preview",
+  "identifier":"com.scale.cutpreview",
+  "build":{"frontendDist":"target/ui"},
+  "app":{
+    "withGlobalTauri":true,
+    "windows":[{"title":"卷材裁切優化器 2.0 Rust Preview 4","width":1280,"height":820,"minWidth":900,"minHeight":600,"maximized":true,"dragDropEnabled":false}],
+    "security":{"csp":"default-src 'self'; connect-src 'self' ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; img-src 'self' data:"}
+  },
+  "bundle":{"active":false,"icon":["icons/icon.ico"]}
+}

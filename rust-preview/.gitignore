@@ -1,0 +1,6 @@
+/target/
+/gen/
+*.log
+*.exe
+/Pitch-*.xlsx
+/Preview-*-reports/

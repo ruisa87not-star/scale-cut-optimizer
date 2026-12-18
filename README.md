@@ -10,6 +10,8 @@ Scale Cut Optimizer 是一款 Windows 卷材排料工具。輸入訂單、新卷
 
 下載後直接執行 `.exe` 即可使用。介面及 Excel 報表支援繁體中文與英文。
 
+**開發預覽版**　[關於 Rust Preview 4 與 Windows 建置方式](rust-preview/README.md)。預覽版沿用 React 介面，改用 Tauri 2 與 Rust。特殊節距排料會先比較新卷數，卷數相同時再比較不可回收碎料。
+
 ## 快速開始
 
 1. 設定新卷長度與可回收門檻。相同長度的餘料可按數量批量新增。
@@ -20,7 +22,7 @@ Scale Cut Optimizer 是一款 Windows 卷材排料工具。輸入訂單、新卷
 
 ## 原始碼與開發
 
-桌面版以 Electron 封裝 React 介面，使用 C++17 引擎計算排料。Windows 建置需要 Node.js、pnpm，以及含 C++ 工作負載的 Visual Studio 2022 Build Tools。
+v1.7.0 以 Electron 封裝 React 介面，使用 C++17 引擎計算排料。Windows 建置需要 Node.js、pnpm，以及含 C++ 工作負載的 Visual Studio 2022 Build Tools。
 
 - [桌面版開發文件](desktop-react-cpp/README.md) 包含執行、打包、匯入格式及裁切規則。
 - [舊版 Python 腳本](scale_calculator_v2.0.6.py) 是原有的獨立版本。
@@ -39,4 +41,6 @@ Scale Cut Optimizer is a Windows desktop app for planning cuts from rolls of mat
 
 The optimizer supports fixed-pitch cutting and joins between compatible end segments. Use the same length unit throughout an order.
 
-The desktop app uses Electron, React, and a C++17 optimization engine. For Windows build and packaging instructions, see the [desktop documentation (Traditional Chinese)](desktop-react-cpp/README.md).
+Version 1.7.0 uses Electron, React, and a C++17 optimization engine. For Windows build and packaging instructions, see the [desktop documentation (Traditional Chinese)](desktop-react-cpp/README.md).
+
+[Rust Preview 4](rust-preview/README.md) uses Tauri 2 and the same React interface. Its Rust engine ranks pitch plans by new roll count first, then by non-reusable scrap. See the [Windows build instructions](rust-preview/README.md#build-on-windows).
